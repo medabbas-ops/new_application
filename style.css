@@ -1,0 +1,92 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f0f9;
+    color: #4a4a4a;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #8a2be2; /* Violet */
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+    width: 50px;
+    height: 50px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+/* Intro */
+.intro {
+    text-align: center;
+    padding: 40px;
+    background-color: #ff66b2; /* Rose clair */
+    color: white;
+}
+
+.intro h2 {
+    font-size: 2em;
+}
+
+/* Section des cours */
+.cours {
+    padding: 20px;
+    text-align: center;
+}
+
+.cours h2 {
+    font-size: 2em;
+}
+
+.cours-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cours-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.cours-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.cours-card a {
+    display: block;
+    margin-top: 10px;
+    color: #8a2be2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cours-card a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #8a2be2;
+    color: white;
+}
+
